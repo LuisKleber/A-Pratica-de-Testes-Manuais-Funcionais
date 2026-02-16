@@ -1,0 +1,58 @@
+Este documento tem como objetivo demonstrar a aplicação de conhecimentos em Análise e Teste de Software, evidenciando a capacidade de interpretar requisitos, 
+ estruturar cenários de validação e organizar artefatos de qualidade utilizados no dia a dia de times ágeis.
+O material apresenta exemplos práticos de definição de fluxo de trabalho, ciclo de vida de defeitos, elaboração de User Stories, 
+ construção de mind-map e modelagem de casos de teste nos formatos step-by-step e BDD.
+A proposta é simular um ambiente real de projeto, reforçando boas práticas de documentação, 
+ rastreabilidade e comunicação entre as áreas envolvidas no desenvolvimento de software.
+
+Plano de Fluxo de Trabalho:
+    Backlog → Refinamento → Em desenvolvimento → Code Review → Teste → Homologação → Produção
+    Ciclo de Vida do Bug
+        1 Novo – defeito identificado pelo QA.
+        2 Em análise – time avalia causa e prioridade.
+        3 Em correção – desenvolvedor trabalhando na solução.
+        4 Pronto para teste – retorna para validação do QA.
+        5 Aprovado – corrigido com sucesso.
+        6 Fechado – finalizado.
+        7 Reaberto – problema persiste.
+
+User Stories:
+
+    User Story 1 – Login
+    Como cliente cadastrado, quero informar usuário e senha para acessar minha conta.
+    Critérios de aceite:
+    1 Permitir login com dados válidos.
+    2 Exibir erro para senha incorreta
+
+User Story 2 – Carrinho
+
+    Como cliente da loja, quero adicionar produtos ao carrinho para finalizar minha compra.
+    Critérios de aceite:
+    1 Produto deve ser incluído.
+    2 Valor total deve atualizar
+
+Mind-map – User Story de Login
+
+    1 Campos: usuário, senha.
+    2 Botão: entrar.
+    3 Validações: senha incorreta, usuário inexistente, campos vazios.
+    4 Segurança: bloqueio após tentativas.
+
+Casos de Teste – Step by Step
+
+    ID Título Pré-condição Resultado esperado
+    CT-01 Login com sucesso Usuário cadastrado Usuário autenticado com sucesso
+    CT-02 Login senha inválida Usuário cadastrado Sistema exibe mensagem de erro
+
+Casos de Teste – BDD
+
+Cenário: Login com sucesso
+    Dado que o usuário está na página de login
+    Quando informa usuário e senha válidos
+    Então deve acessar sua conta
+
+Cenário: Senha incorreta
+    Dado que o usuário está na página de login
+    Quando informa senha inválida
+    Então deve ver a mensagem de erro
+
